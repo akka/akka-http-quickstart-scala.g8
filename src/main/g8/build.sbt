@@ -20,10 +20,10 @@ lazy val root = (project in file(".")).
       "com.typesafe.akka" %% "akka-actor-typed"         % akkaVersion,
       "com.typesafe.akka" %% "akka-stream"              % akkaVersion,
       "com.typesafe.akka" %% "akka-pki"                 % akkaVersion,
-      "ch.qos.logback"    % "logback-classic"           % "1.5.17",
+      "ch.qos.logback"    % "logback-classic"           % "1.6.8",
 
       "com.typesafe.akka" %% "akka-http-testkit"        % akkaHttpVersion % Test,
       "com.typesafe.akka" %% "akka-actor-testkit-typed" % akkaVersion     % Test,
-      "org.scalatest"     %% "scalatest"                % "3.2.12"        % Test
+      "org.scalatest"     %% "scalatest"                % "3.2.20"        % Test
     )
   )
